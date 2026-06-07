@@ -1,0 +1,6 @@
+{
+  "name": "SparkClean Pro",
+  "description": "Luxury professional cleaning services in Ahmedabad and Gujarat, offering deep home, office, kitchen detailing, and restorative upholstery sanitization with interactive before & after showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
